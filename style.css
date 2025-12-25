@@ -1,0 +1,31 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #111;
+}
+
+h1 {
+    font-family: "Noto Sans", sans-serif;
+    font-size: 15rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    background-image: url("bg.jpg");
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: animate 20s linear infinite;
+}
+
+@keyframes animate {
+    from {
+        background-position-x: 0%;
+    }
+
+    to {
+        background-position-x: 200%;
+    }
+}
